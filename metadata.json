@@ -1,0 +1,6 @@
+{
+  "name": "Expert",
+  "description": "Multilingual AI voice companion and autonomous assistant with anime themes, custom voice options, always-on listening, vision, and multi-agent swarm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

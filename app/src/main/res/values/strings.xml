@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Expert</string>
+    <string name="notification_channel_name">Expert Always-On Voice</string>
+    <string name="notification_channel_desc">Keeps Expert listening hands-free in the background until you turn it off.</string>
+    <string name="notification_listening_title">Expert is listening</string>
+    <string name="notification_listening_text">Hands-free background mic is active. Tap Stop to pause.</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_open">Open</string>
+    <string name="status_ready">Ready — Tap Call or Say Hi</string>
+    <string name="status_listening">Live Hai — Sun Raha Hoon...</string>
+    <string name="status_always_on">Always-On Active — Listening</string>
+    <string name="status_thinking">Soch Raha Hoon...</string>
+    <string name="status_speaking">Expert Bol Raha Hai...</string>
+    <string name="status_mic_needed">Mic Permission Required</string>
+    <string name="cd_open_menu">Open control matrix</string>
+    <string name="cd_notifications">Toggle always-on listening</string>
+    <string name="cd_mic_toggle">Toggle microphone</string>
+    <string name="cd_live_call">Start or end live voice call</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_attach_image">Attach photo for Vision AI</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_speak_message">Read message aloud</string>
+    <string name="cd_copy_message">Copy message</string>
+    <string name="cd_delete_item">Delete item</string>
+</resources>
